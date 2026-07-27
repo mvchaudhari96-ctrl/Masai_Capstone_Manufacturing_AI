@@ -1,0 +1,21 @@
+<form action="/predict" method="POST">
+
+<label>Hot Mixer Temperature</label><br>
+<input type="number" name="hot_temp" required><br><br>
+
+<label>Cooler Temperature</label><br>
+<input type="number" name="cool_temp" required><br><br>
+
+<label>Mixing Time</label><br>
+<input type="number" name="mixing_time" required><br><br>
+
+<label>Downtime</label><br>
+<input type="number" name="downtime" required><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+{% if prediction %}
+<h2>Prediction: {{ prediction }}</h2>
+{% endif %}

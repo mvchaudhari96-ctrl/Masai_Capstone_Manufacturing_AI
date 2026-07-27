@@ -1,0 +1,136 @@
+# AI-Driven Manufacturing Analytics
+
+## Masai School Applied AI & ML Capstone Project
+
+### Project Title
+AI-Driven Manufacturing Analytics for Dry Blend Material Handling System using Machine Learning, Flask and Generative AI
+
+---
+
+## Project Overview
+
+This project demonstrates an end-to-end AI solution for manufacturing analytics using a real-world production dataset. The project covers data engineering, SQL analysis, machine learning, Flask deployment and Generative AI (RAG).
+
+---
+
+## Business Problem
+
+Manufacturing industries generate a large amount of production data every day. Analysing this data helps identify production issues, reduce downtime, improve batch quality and support better operational decisions.
+
+---
+
+## Project Objectives
+
+- Clean and preprocess manufacturing data
+- Perform SQL analysis using SQLite
+- Conduct Exploratory Data Analysis (EDA)
+- Build Machine Learning models
+- Predict manufacturing batch status
+- Deploy the model using Flask
+- Build a Generative AI assistant using LangChain and FAISS
+
+---
+
+# Project Structure
+
+```
+AI-Driven-Manufacturing-Analytics/
+
+├── README.md
+├── requirements.txt
+├── Final_Capstone_Project_Report.pdf
+├── Final_Capstone_Presentation.pptx
+
+├── Part_1_Data_Engineering_SQL_EDA/
+├── Part_2_Predictive_Modeling/
+├── Part_3_Flask_Application/
+└── Part_4_Generative_AI/
+```
+
+---
+
+# Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SQLite
+- SQL
+- Scikit-learn
+- Flask
+- LangChain
+- FAISS
+- Google Gemini API
+- Git
+- GitHub
+- VS Code
+
+---
+
+# Machine Learning Models
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+---
+
+# Project Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. SQL Analysis
+4. Exploratory Data Analysis
+5. Feature Engineering
+6. Machine Learning
+7. Model Evaluation
+8. Flask Deployment
+9. Generative AI (RAG)
+
+---
+
+# Repository Contents
+
+## Part 1
+- Data Engineering
+- SQL
+- EDA
+
+## Part 2
+- Machine Learning
+- Model Training
+- Model Evaluation
+
+## Part 3
+- Flask Web Application
+
+## Part 4
+- LangChain
+- FAISS
+- Manufacturing SOP
+- Generative AI
+
+---
+
+# Future Scope
+
+- Predictive Maintenance
+- Real-Time SCADA Integration
+- IoT-Based Monitoring
+- Cloud Deployment
+- AI-Based Quality Prediction
+
+---
+
+# Author
+
+**Mayur Chaudhari**
+
+Masai School Applied AI & ML Capstone Project
+
+---
+
+# License
+
+This project is developed for educational purposes as part of the Masai School Applied AI & ML Capstone Project.

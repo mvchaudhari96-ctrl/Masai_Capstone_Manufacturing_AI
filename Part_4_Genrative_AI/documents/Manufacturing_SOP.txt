@@ -1,0 +1,85 @@
+Manufacturing SOP
+
+Standard Operating Procedure (SOP)
+
+Dry Blend Material Handling System, Automixer Automation, SCADA Operation & PVC/UPVC Compounding
+
+Purpose
+
+This SOP defines the standard procedure for producing PVC/UPVC dry blend
+safely and consistently using the Automixer system and SCADA-controlled
+process.
+
+Scope
+
+Applicable to production operators, shift in-charge personnel,
+maintenance teams, and quality engineers working in the PVC/UPVC
+compounding plant.
+
+Responsibilities
+
+-   Verify raw material availability before batch start.
+-   Confirm recipe selection in SCADA.
+-   Monitor process temperatures and alarms.
+-   Record production and downtime.
+-   Report abnormalities immediately.
+
+Raw Materials
+
+-   PVC Resin
+-   Calcium Carbonate (CaCO3)
+-   Ca-Zn Stabilizer
+-   CPE Impact Modifier
+-   Processing Aid
+-   Internal & External Lubricants
+-   Pigments
+
+Process Flow
+
+1.  Verify batch recipe.
+2.  Load raw materials.
+3.  Start Automixer through SCADA.
+4.  Monitor hot mixer temperature.
+5.  Transfer material to cooler.
+6.  Cool to target temperature.
+7.  Discharge finished dry blend.
+8.  Store and dispatch for extrusion.
+
+Standard Parameters
+
+-   Hot Mixer Temperature: 110–125 °C
+-   Cooler Temperature: 45–55 °C
+-   Mixing Time: 8–12 minutes
+-   Cooling Time: 6–10 minutes
+
+Safety Guidelines
+
+-   Wear PPE at all times.
+-   Never open the mixer while running.
+-   Follow lockout/tagout before maintenance.
+-   Keep the work area clean.
+-   Respond immediately to SCADA alarms.
+
+SCADA Monitoring
+
+Monitor: - Temperature - Motor current - Batch status - Alarm status -
+Downtime
+
+Quality Checks
+
+-   Dry blend should be free flowing.
+-   Colour should be uniform.
+-   Batch weight must match the recipe.
+-   Moisture should be within specification.
+
+Emergency Procedure
+
+-   Press emergency stop if required.
+-   Inform the shift supervisor.
+-   Isolate electrical power before maintenance.
+-   Record the incident.
+
+Conclusion
+
+Following this SOP helps ensure safe operation, consistent product
+quality, reduced downtime, and reliable production.
